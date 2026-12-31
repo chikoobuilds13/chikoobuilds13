@@ -6,6 +6,14 @@ At Teradata, I work on AI Studio, Context Engine, and MCP. I built a [support in
 
 After hours, I build small apps for people I care about, explore agent workflows, and take my camera everywhere.
 
+### Featured build · [Saltzer](https://github.com/chikoobuilds13/saltzer)
+
+I built a review desk for freight dispatchers. An MCP agent can request a shipment hold or release. The dispatcher checks the reason and decides. Saltzer keeps the decision history and blocks stale approvals.
+
+[![Saltzer · Illustrated preview of the dispatcher's review desk](https://raw.githubusercontent.com/chikoobuilds13/saltzer/main/docs/dispatch.svg)](https://github.com/chikoobuilds13/saltzer)
+
+[**Run the local demo**](https://github.com/chikoobuilds13/saltzer#try-the-review-desk) · [Browse the Python source](https://github.com/chikoobuilds13/saltzer/tree/main/saltzer) · [See the tests](https://github.com/chikoobuilds13/saltzer/actions)
+
 ### Try something I built
 
 | Project | Give it a try |
