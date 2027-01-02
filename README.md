@@ -2,19 +2,23 @@
 
 [**Portfolio**](https://aaditya-builds.pages.dev/) · [**Build Lab**](https://aaditya-builds.pages.dev/#lab) · [**Résumé**](https://aaditya-builds.pages.dev/resume) · [**LinkedIn**](https://www.linkedin.com/in/aadityachourey/)
 
-At Teradata, I work on AI Studio, Context Engine, and MCP. I built a [support intelligence platform](https://aaditya-builds.pages.dev/platform) to help teams make release decisions and connect customer issues to the people who can act on them.
+I’m a product builder who likes decisions you can replay. What happens if a dispatcher picks a different truck, a coach moves the back line, or a reviewer stops an AI agent before it acts?
 
-After hours, I build small apps for people I care about, explore agent workflows, and take my camera everywhere.
+### Three open-source projects
 
-### Featured build · [Saltzer](https://github.com/chikoobuilds13/saltzer)
+| Project | What you can do | Try it |
+| --- | --- | --- |
+| [**Saltzer**](https://github.com/chikoobuilds13/saltzer) · Python, MCP, SQLite | Review an agent’s proposed refund, shipment change or deployment. Check who can approve it and what happens when the record changes. | [Take the reviewer’s seat](https://aaditya-builds.pages.dev/#project-saltzer) |
+| [**Winton**](https://github.com/chikoobuilds13/winton) · JavaScript, Node.js, SQLite | Compare freight offers against your fleet’s equipment, available hours and operating costs before assigning a truck. | [Try a dispatch shift](https://aaditya-builds.pages.dev/#project-winton) |
+| [**Pep**](https://github.com/chikoobuilds13/pep) · JavaScript, machine learning | Test a defensive shape against a formation agent, replay the passing lanes or build a training session for your team. | [Play AI Duel](https://aaditya-builds.pages.dev/pep/duel) · [Plan practice](https://aaditya-builds.pages.dev/pep/lab#team) |
 
-I built a review desk for freight dispatchers. An MCP agent can request a shipment hold or release. The dispatcher checks the reason and decides. Saltzer keeps the decision history and blocks stale approvals.
+Each project includes a local example, tests and an MIT license. You can run the examples without a paid AI service.
 
-[![Saltzer · Illustrated preview of the dispatcher's review desk](https://raw.githubusercontent.com/chikoobuilds13/saltzer/main/docs/dispatch.svg)](https://github.com/chikoobuilds13/saltzer)
+### Professional work
 
-[**Run the local demo**](https://github.com/chikoobuilds13/saltzer#try-the-review-desk) · [Browse the Python source](https://github.com/chikoobuilds13/saltzer/tree/main/saltzer) · [See the tests](https://github.com/chikoobuilds13/saltzer/actions)
+At Teradata, I work across AI Studio, Context Engine and MCP. I built a [support intelligence platform](https://aaditya-builds.pages.dev/platform) to help teams make release decisions and connect customer issues to the people who can act on them.
 
-### Try something I built
+### More experiments and personal projects
 
 | Project | Give it a try |
 | --- | --- |
